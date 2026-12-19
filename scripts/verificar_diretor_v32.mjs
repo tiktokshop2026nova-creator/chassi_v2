@@ -16,6 +16,7 @@
  */
 import {execFileSync, execSync} from 'node:child_process';
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 
@@ -27,7 +28,7 @@ const PLANO = path.join(ROOT, 'src', 'diretor', 'aviao_drone_v2_diretor_v32.json
 const PALAVRAS = path.join(ROOT, 'public', 'assets', 'aviao_drone_v2', 'locucao_v3_palavras.json');
 const LOCUCAO = path.join(ROOT, 'public', 'assets', 'aviao_drone_v2', 'locucao_v3.mp3');
 const TAKES = path.join(ROOT, 'public', 'assets', 'aviao_drone_v2', 'takes');
-const STILL = path.join('F:\\TikTok_Lab_Produtos\\tmp_render', 'diretor_v32_frame0.png');
+const STILL = path.join(os.tmpdir(), 'diretor_v32_frame0.png');
 
 const MOVIMENTOS = new Set([
   'SakugaTimingShift',
