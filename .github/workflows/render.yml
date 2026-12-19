@@ -33,6 +33,9 @@ jobs:
       - name: Garantir browser do Remotion
         run: npx remotion browser ensure
 
+      - name: Instalar ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
       - name: Garantir FFmpeg/FFprobe
         run: |
           ffmpeg -version
