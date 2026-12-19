@@ -63,7 +63,7 @@ const VERMELHO = '#EF4444';
 const AMBAR = '#F59E0B';
 const LARANJA = '#FF6B00';
 
-const Card: React.FC<{y: number; children: React.ReactNode; acento?: string}> = ({y, children, acento}) => (
+const Card: React.FC<{y: number; children: React.ReactNode; acento?: string}> = ({y, children, acento}: {y: number; children: React.ReactNode; acento?: string}) => (
   <div
     style={{
       position: 'absolute',
@@ -83,7 +83,7 @@ const Card: React.FC<{y: number; children: React.ReactNode; acento?: string}> = 
 );
 
 /** Brilho de acento por trás do palco - preenche os frames mortos sem texto. */
-const Acento: React.FC<{cor: string}> = ({cor}) => (
+const Acento: React.FC<{cor: string}> = ({cor}: {cor: string}) => (
   <div
     style={{
       position: 'absolute',
@@ -95,7 +95,7 @@ const Acento: React.FC<{cor: string}> = ({cor}) => (
 );
 
 /** Palco dos efeitos: sempre o mesmo retângulo, abaixo da headline - zero colisão. */
-const MediaZone: React.FC<{children: React.ReactNode}> = ({children}) => (
+const MediaZone: React.FC<{children: React.ReactNode}> = ({children}: {children: React.ReactNode}) => (
   <div
     style={{
       position: 'absolute',
