@@ -1,0 +1,58 @@
+name: Render Remotion
+
+on:
+  workflow_dispatch:
+    inputs:
+      composicao:
+        description: 'ID da composicao Remotion a renderizar'
+        required: true
+        type: string
+        default: 'AviaoDroneV2DiretorV32'
+      arquivo_saida:
+        description: 'Nome do arquivo de video gerado'
+        required: false
+        type: string
+        default: 'aviao_drone_v2_diretor_v32_1080p.mp4'
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'npm'
+
+      - name: Instalar dependencias
+        run: npm ci
+
+      - name: Garantir browser do Remotion
+        run: npx remotion browser ensure
+
+      - name: Garantir FFmpeg/FFprobe
+        run: |
+          ffmpeg -version
+          ffprobe -version
+
+      - name: Typecheck
+        run: npx tsc --noEmit
+
+      - name: Validar Diretor v3.2
+        run: node scripts/verificar_diretor_v32.mjs
+
+      - name: Criar diretorio de saida
+        run: mkdir -p out
+
+      - name: Renderizar composicao em 1080p (escala 1.0)
+        run: npx remotion render src/index.ts "${{ github.event.inputs.composicao }}" "out/${{ github.event.inputs.arquivo_saida }}" --scale=1.0
+
+      - name: Upload do video
+        uses: actions/upload-artifact@v4
+        with:
+          name: render-${{ github.event.inputs.composicao }}-1080p
+          path: out/${{ github.event.inputs.arquivo_saida }}
+          retention-days: 7

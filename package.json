@@ -1,0 +1,41 @@
+{
+  "name": "motor_vendas",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm run verificar",
+    "verificar": "node testes/verify.js",
+    "validar:schema": "npx tsx testes/schema.test.ts",
+    "validar:piloto": "npx tsx src/schema/validar-piloto.ts",
+    "validar:sync": "npx tsx testes/sync.test.ts",
+    "baseline:atualizar": "node testes/atualizar-baseline.js",
+    "baixar:sfx": "node scripts/baixar-sfx.mjs --banco",
+    "locucao": "node scripts/gerar_locucao.js",
+    "novo-produto": "node scripts/novo-produto.mjs",
+    "registrar": "node scripts/registrar.mjs",
+    "ver-video": "node scripts/ver-video.mjs",
+    "nova-versao": "node scripts/nova-versao.mjs",
+    "prerender": "npm run verificar",
+    "render:rascunho": "npm run prerender && npx remotion render --scale=0.35 --crf=32 --output=tmp_render/rascunho.mp4",
+    "render:final": "npm run prerender && npx remotion render --output=out/final.mp4"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "@remotion/google-fonts": "4.0.549",
+    "@remotion/renderer": "4.0.549",
+    "mediabunny": "1.66.0",
+    "remotion": "4.0.549",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.15"
+  }
+}

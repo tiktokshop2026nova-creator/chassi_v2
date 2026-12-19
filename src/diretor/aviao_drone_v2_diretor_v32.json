@@ -1,0 +1,191 @@
+[
+  {
+    "beat": 1,
+    "palavra_inicio": 1,
+    "palavra_fim": 12,
+    "funcao": "gancho",
+    "nivel": "impacto",
+    "em_cima": {
+      "movimento": "SakugaTimingShift",
+      "texto": "JOGUEI DIRETO NO MURO",
+      "grafismo": "public/assets/aviao_drone_v2/produto_q1.png",
+      "card": "nenhum",
+      "cor_card": "azul",
+      "cor_texto": "branco"
+    },
+    "embaixo": {
+      "clipe": "copy_BCAFE136-E728-423F-BD85-A9332DE37ABA.mov",
+      "inicio_no_clipe_s": 18.5
+    },
+    "sfx": null,
+    "nota": "take_faltando: usando voo rasante no muro (18,5s-21,83s, mesmo trecho contínuo 11,63s-21,9s) ate gravar o arremesso direto; janela sem interseção com o Beat 02 (13,9s-17,93s); Trilha 2 com produto desde o frame 0."
+  },
+  {
+    "beat": 2,
+    "palavra_inicio": 13,
+    "palavra_fim": 23,
+    "funcao": "estender_duvida",
+    "nivel": "medio",
+    "em_cima": {
+      "movimento": "NeonFrameForerun",
+      "texto": "SERÁ QUE AGUENTA?",
+      "grafismo": "public/assets/aviao_drone_v2/v3_q1_impacto.png",
+      "card": "nenhum",
+      "cor_card": "azul",
+      "cor_texto": "branco"
+    },
+    "embaixo": {
+      "clipe": "copy_BCAFE136-E728-423F-BD85-A9332DE37ABA.mov",
+      "inicio_no_clipe_s": 13.9
+    },
+    "sfx": null,
+    "nota": "Excecao Regra 6: mesmo arquivo .mov do Beat 1 em janela distinta (13,9s) porque so existem 2 arquivos na pasta takes; janela contínua (corte do .mov so em 21,9s) pula o pé descalço e cobre o beat inteiro."
+  },
+  {
+    "beat": 3,
+    "palavra_inicio": 24,
+    "palavra_fim": 34,
+    "funcao": "mecanismo_decolagem",
+    "nivel": "leve",
+    "em_cima": {
+      "movimento": "Basic3DScene",
+      "texto": "1 TOQUE E DECOLA",
+      "grafismo": null,
+      "card": "nenhum",
+      "cor_card": "verde",
+      "cor_texto": "branco"
+    },
+    "embaixo": {
+      "clipe": "copy_03519B6A-52C5-4043-957A-ADBB02F54237.mov",
+      "inicio_no_clipe_s": 0
+    },
+    "sfx": null,
+    "nota": "Troca de arquivo de take (3,73s cobre os 3,38s do beat) mostrando controles e decolagem do chao. Grafismo null: botao 3D/UI nativo do Chassi 2 (aperto fisico + anel verde #10B981) aposentou o PNG estatico."
+  },
+  {
+    "beat": 4,
+    "palavra_inicio": 35,
+    "palavra_fim": 44,
+    "funcao": "estabilidade_voo",
+    "nivel": "medio",
+    "em_cima": {
+      "movimento": "SakugaTimingShift",
+      "texto": "ESTABILIZA NO AR",
+      "grafismo": null,
+      "card": "nenhum",
+      "cor_card": "azul",
+      "cor_texto": "branco"
+    },
+    "embaixo": {
+      "clipe": "copy_BCAFE136-E728-423F-BD85-A9332DE37ABA.mov",
+      "inicio_no_clipe_s": 17.67
+    },
+    "sfx": null,
+    "nota": "Trecho de voo estavel (17,67s) pareado com os 4 rotores. Grafismo null: modulo nativo de estabilidade (4 rotores em sincronia + horizonte travando em #2563EB) aposentou o PNG do giroscopio."
+  },
+  {
+    "beat": 5,
+    "palavra_inicio": 45,
+    "palavra_fim": 56,
+    "funcao": "tensao_parede",
+    "nivel": "medio",
+    "em_cima": {
+      "movimento": "NeonFrameForerun",
+      "texto": "A PAREDE TÁ LOGO ALI",
+      "grafismo": "public/assets/aviao_drone_v2/v3_q4_parede.png",
+      "card": "nenhum",
+      "cor_card": "azul",
+      "cor_texto": "branco"
+    },
+    "embaixo": {
+      "clipe": "copy_BCAFE136-E728-423F-BD85-A9332DE37ABA.mov",
+      "inicio_no_clipe_s": 23.95
+    },
+    "sfx": null,
+    "nota": "Excecao Regra 6: janela contínua do mesmo .mov longo (23,95s-27,18s, trecho sem corte interno 21,9s-33,4s) com drone junto ao muro/portão, preparando o fechamento do loop; zero interseção com Beat 04 (17,67s-21,07s) e Beat 06 (19,5s-23,9s)."
+  },
+  {
+    "beat": 6,
+    "palavra_inicio": 57,
+    "palavra_fim": 68,
+    "funcao": "prova_fechamento_loop",
+    "nivel": "impacto",
+    "em_cima": {
+      "movimento": "BulletTimeFreezeOrbit",
+      "texto": "ESPUMA ABSORVE O TRANCO",
+      "grafismo": "public/assets/aviao_drone_v2/painelB_q2.png",
+      "card": "nenhum",
+      "cor_card": "azul",
+      "cor_texto": "branco"
+    },
+    "embaixo": {
+      "clipe": "copy_BCAFE136-E728-423F-BD85-A9332DE37ABA.mov",
+      "inicio_no_clipe_s": 19.5
+    },
+    "sfx": null,
+    "nota": "Excecao Regra 5 e 6: 2o impacto usado no fechamento do loop (batida no muro em 19,5s ate descida intacto) com janela distinta do .mov longo; beat longo (4,40s) exige orbita continua."
+  },
+  {
+    "beat": 7,
+    "palavra_inicio": 69,
+    "palavra_fim": 79,
+    "funcao": "beneficio_leds",
+    "nivel": "leve",
+    "em_cima": {
+      "movimento": "Basic3DScene",
+      "texto": "LEDS ACESOS NO AR",
+      "grafismo": "public/assets/aviao_drone_v2/produto_q4.png",
+      "card": "nenhum",
+      "cor_card": "azul",
+      "cor_texto": "branco"
+    },
+    "embaixo": {
+      "clipe": "copy_BCAFE136-E728-423F-BD85-A9332DE37ABA.mov",
+      "inicio_no_clipe_s": 29.43
+    },
+    "sfx": null,
+    "nota": "Respiro apos impacto; janela 29,43s-33,40s (3,97s disponiveis para 3,78s do beat, margem justa de 0,19s) mostrando LEDs acesos e voo baixo."
+  },
+  {
+    "beat": 8,
+    "palavra_inicio": 80,
+    "palavra_fim": 90,
+    "funcao": "reforco_iniciante",
+    "nivel": "medio",
+    "em_cima": {
+      "movimento": "CountdownArcScatter",
+      "texto": "RESISTENTE PRA INICIANTE",
+      "grafismo": null,
+      "card": "nenhum",
+      "cor_card": "azul",
+      "cor_texto": "branco"
+    },
+    "embaixo": {
+      "clipe": "copy_BCAFE136-E728-423F-BD85-A9332DE37ABA.mov",
+      "inicio_no_clipe_s": 26.23
+    },
+    "sfx": null,
+    "nota": "grafismo null porque o MedidorProgressoOficial (copia literal do medidor_progresso do Chassi 1) opera nativo com 3 estagios (BATEU / ABSORVEU / VOA); janela distinta (26,63s) com controle em maos."
+  },
+  {
+    "beat": 9,
+    "palavra_inicio": 91,
+    "palavra_fim": 102,
+    "funcao": "cta",
+    "nivel": "medio",
+    "em_cima": {
+      "movimento": "NeonFrameForerun",
+      "texto": "TOCA NO CARRINHO LARANJA",
+      "grafismo": "public/assets/aviao_drone_v2/produto_q2.png",
+      "card": "nenhum",
+      "cor_card": "laranja",
+      "cor_texto": "branco"
+    },
+    "embaixo": {
+      "clipe": "copy_BCAFE136-E728-423F-BD85-A9332DE37ABA.mov",
+      "inicio_no_clipe_s": 6.5
+    },
+    "sfx": null,
+    "nota": "CTA com presenca humana + drone no ar (6,5s) e botao #FF6B00 + seta laranja; manter produto_q2 visivel continuo sem sumir na entrada da moldura."
+  }
+]
